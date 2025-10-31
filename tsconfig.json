@@ -1,0 +1,64 @@
+{
+  "compilerOptions": {
+    /* =========================
+       ✅ Basic settings
+    ========================== */
+    "target": "ESNext",
+    "lib": [
+      "DOM",
+      "DOM.Iterable",
+      "ESNext"
+    ],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    /* =========================
+       ✅ Output & Modules
+    ========================== */
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    /* =========================
+       ✅ Path aliases (import "@/...")
+    ========================== */
+    "baseUrl": ".",
+    "paths": {
+      "@/*": [
+        "src/*"
+      ]
+    },
+    /* =========================
+       ✅ TypeScript strict options
+    ========================== */
+    "allowSyntheticDefaultImports": true,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "noImplicitAny": false,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ]
+  },
+  /* =========================
+     ✅ Files included in build
+  ========================== */
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts"
+  ],
+  /* =========================
+     ✅ Excluded folders
+  ========================== */
+  "exclude": [
+    "node_modules"
+  ]
+}
